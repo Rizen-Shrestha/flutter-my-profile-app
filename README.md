@@ -1,17 +1,18 @@
-# rizen_app
+## Flavor Setup
 
-A new Flutter project.
+This project uses three different environments (flavors): Development, Staging, and Production.
 
-## Getting Started
+### Setup Steps
+* Added the flutter_flavorizr package under the dev dependencies.
+* Configured the app names, application IDs, and custom icon paths for all three environments inside the pubspec.yaml file.
+* Placed the flavor icons into their respective assets/flavors/ subfolders.
+* Ran the flavorizr generation script in the terminal to automatically configure the native Android and iOS source codes.
+* Updated the main application to read and display the flavor next to the username.
 
-This project is a starting point for a Flutter application.
+### Execution Commands
 
-A few resources to get you started if this is your first Flutter project:
+Following are the commands to run each environment:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* **Development:** flutter run --flavor dev
+* **Staging:** flutter run --flavor staging
+* **Production:** flutter run --flavor prod

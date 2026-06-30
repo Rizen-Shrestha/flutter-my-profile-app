@@ -51,6 +51,8 @@ dev_dependencies:
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
+  flutter_flavorizr: ^2.5.0
+
 # The following section is specific to Flutter packages.
 flutter:
 
@@ -88,3 +90,35 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+flavorizr:
+  app:
+    android:
+      flavorDimensions: "app"
+
+  flavors:
+    dev:
+      app:
+        name: "MyApp - Dev"
+        icon: "assets/flavors/dev/icon.png" # 🟢 Moved inside app block
+      android:
+        applicationId: "com.islington.rizen_app.dev"
+      ios:
+        bundleId: "com.islington.rizen_app.dev"
+
+    staging:
+      app:
+        name: "MyApp - Staging"
+        icon: "assets/flavors/staging/icon.png" # 🟢 Moved inside app block
+      android:
+        applicationId: "com.islington.rizen_app.staging"
+      ios:
+        bundleId: "com.islington.rizen_app.staging"
+
+    prod:
+      app:
+        name: "MyApp - Prod"
+        icon: "assets/flavors/prod/icon.png" # 🟢 Moved inside app block
+      android:
+        applicationId: "com.islington.rizen_app.prod"
+      ios:
+        bundleId: "com.islington.rizen_app.prod"
